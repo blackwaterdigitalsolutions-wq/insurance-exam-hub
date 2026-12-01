@@ -3,133 +3,259 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Free Insurance License Practice Exams | Pass the License</title>
-<meta name="description" content="Free state-specific practice exams for insurance licensing - Life & Health and Property & Casualty. Questions written from official state sources with instant explanations.">
+<title>Free Insurance &amp; Securities License Practice Exams | Pass the License</title>
+<meta name="description" content="Free practice exams for 8 licensing exams: Life &amp; Health and Property &amp; Casualty with state law for all 50 states and DC, plus SIE, Series 6, 7, 63, 65 and 66. Explanations with sources, no signup.">
 <meta name="p:domain_verify" content="6a43f7d412e6b9397fa7392e6b1dadfd"/>
+<meta name="theme-color" content="#0d1330">
 <style>
-:root{--teal:#0f766e;--gold:#b45309;--ink:#1f2937;--bg:#f8fafc}
+:root{--navy:#0d1330;--navy2:#1b2552;--accent:#f5b83d;--blue:#2f5bd3;--ink:#1a2033;--muted:#5b6478;--line:#e3e7ef;--bg:#f5f7fb;--card:#fff;--hl:rgba(245,184,61,.45)}
+@media (prefers-color-scheme:dark){:root{--ink:#e7eaf3;--muted:#a3abc0;--line:#2a3354;--bg:#0a0f26;--card:#121a3a;--blue:#8fb0ff}}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
-.wrap{max-width:960px;margin:0 auto;padding:0 20px}
-header{background:#0b3b39;color:#fff;padding:56px 0 48px;text-align:center}
-header h1{font-size:2rem;margin-bottom:12px}
-header p{max-width:640px;margin:0 auto;opacity:.92;font-size:1.05rem}
-.stats{display:flex;gap:16px;justify-content:center;margin-top:28px;flex-wrap:wrap}
-.stat{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:10px;padding:12px 22px;text-align:center}
-.stat b{display:block;font-size:1.4rem;color:#fbbf24}
-.stat span{font-size:.85rem;opacity:.85}
-section{padding:40px 0}
-h2{font-size:1.4rem;margin-bottom:8px;color:#0b3b39}
-.sub{color:#4b5563;margin-bottom:24px;max-width:640px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}
-.card{background:#fff;border:1px solid #e5e7eb;border-radius:10px;padding:16px 18px;text-decoration:none;color:var(--ink);display:flex;flex-direction:column;gap:6px;transition:border-color .15s,transform .15s}
-.card:hover{border-color:var(--teal);transform:translateY(-2px)}
-.card:target{border-color:var(--gold);box-shadow:0 0 0 3px rgba(180,83,9,.25)}
-.st{font-weight:600}
-.go{color:var(--teal);font-size:.9rem;font-weight:600}
-.faq{background:#fff;border:1px solid #e5e7eb;border-radius:12px;padding:28px;margin-top:8px}
-.faq h3{margin:18px 0 6px;color:#0b3b39}
-.faq h3:first-child{margin-top:0}
-.faq p{color:#4b5563}
-.cta{text-align:center;padding:24px 0 48px}
-.btn{display:inline-block;background:var(--teal);color:#fff;font-weight:700;font-size:1.05rem;padding:14px 34px;border-radius:10px;text-decoration:none}
-.btn:hover{background:#0d655f}
-footer{text-align:center;color:#6b7280;font-size:.85rem;padding:24px 0 40px}
-footer a{color:var(--teal)}
+html{scroll-padding-top:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55;-webkit-text-size-adjust:100%}
+a{color:var(--blue)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 16px}
+.top{background:var(--navy);color:#fff}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:56px}
+.brand{color:#fff;text-decoration:none;font-weight:800;letter-spacing:.2px}
+.brand span{color:var(--accent)}
+.top nav a{color:#cdd5f3;text-decoration:none;font-size:.9rem;margin-left:16px}
+header{background:linear-gradient(160deg,var(--navy) 0%,var(--navy2) 100%);color:#fff;padding:36px 0 44px}
+h1{font-size:clamp(1.6rem,5.5vw,2.5rem);line-height:1.15;margin-bottom:12px;max-width:760px}
+.lede{color:#d6dcf3;max-width:640px;font-size:1.05rem}
+.ctas{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.btn{display:inline-block;font-weight:700;padding:13px 22px;border-radius:10px;text-decoration:none;background:var(--accent);color:#1a1a1a}
+.btn.ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.4)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:30px}
+.stat{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:12px 14px}
+.stat b{display:block;font-size:1.55rem;color:var(--accent);line-height:1.2}
+.stat span{font-size:.82rem;color:#c3cbe8}
+section{padding:40px 0 8px}
+h2{font-size:1.45rem;margin-bottom:6px}
+.sub{color:var(--muted);margin-bottom:18px;max-width:680px}
+.jump{display:flex;gap:8px;margin-bottom:18px;max-width:420px}
+.jump select{flex:1;font-size:1rem;padding:11px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px}
+.card:target,.card:focus:not(:focus-visible){outline:none}
+.state{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;transition:border-color .15s,box-shadow .15s}
+.state:hover{border-color:var(--blue)}
+.card{display:flex;flex-direction:column;gap:2px;padding:13px 15px 10px;text-decoration:none;color:var(--ink);scroll-margin-top:24px}
+.st{font-weight:700}
+.go{color:var(--blue);font-size:.88rem;font-weight:600}
+.pc{display:block;padding:8px 15px 11px;border-top:1px dashed var(--line);font-size:.85rem;font-weight:600;text-decoration:none;color:var(--muted)}
+.pc:hover{color:var(--blue)}
+.card:target{background:rgba(245,184,61,.14)}
+.state:has(.card:target){border-color:var(--accent);box-shadow:0 0 0 3px var(--hl)}
+.exams{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.exam{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;text-decoration:none;color:var(--ink);display:flex;flex-direction:column;gap:4px}
+.exam:hover{border-color:var(--blue)}
+.exam b{font-size:1.15rem}
+.tag{align-self:flex-start;font-size:.7rem;font-weight:700;letter-spacing:.6px;text-transform:uppercase;background:var(--navy);color:var(--accent);padding:3px 8px;border-radius:6px}
+.cnt{font-size:.88rem;font-weight:600;color:var(--muted)}
+.blurb{font-size:.9rem;color:var(--muted);flex:1}
+.exam .go{margin-top:6px}
+.band{background:var(--navy);color:#fff;border-radius:16px;padding:22px;display:grid;grid-template-columns:1fr auto;gap:16px;align-items:center;margin-top:14px}
+.band h3{font-size:1.2rem;margin-bottom:4px}
+.band p{color:#c9d1ee;font-size:.95rem}
+.feats{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.feat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:15px}
+.feat b{display:block;margin-bottom:3px}
+.feat p{font-size:.92rem;color:var(--muted)}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:700;padding:15px 44px 15px 16px;list-style:none;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:18px;top:12px;font-size:1.3rem;color:var(--blue)}
+details[open] summary::after{content:"-"}
+details p{padding:0 16px 16px;color:var(--muted)}
+.final{text-align:center;padding:36px 0 20px}
+footer{text-align:center;color:var(--muted);font-size:.85rem;padding:20px 0 40px}
+@media (max-width:560px){.top nav a.hide-sm{display:none}.band{grid-template-columns:1fr}.btn{flex:1;text-align:center}}
 </style>
 </head>
 <body>
+<div class="top"><div class="wrap">
+<a class="brand" href="https://passthelicense.com/">Pass the <span>License</span></a>
+<nav><a href="#states">States</a><a href="#exams">Exams</a><a class="hide-sm" href="#faq">FAQ</a></nav>
+</div></div>
 <header>
 <div class="wrap">
-<h1>Free Insurance License Practice Exams</h1>
-<p>State-specific practice questions for Life &amp; Health and Property &amp; Casualty licensing exams - written from official state statutes and regulations, with instant explanations. Free, no signup.</p>
+<h1>Free license practice exams for insurance and securities</h1>
+<p class="lede">State-law practice for Life &amp; Health and Property &amp; Casualty in all 50 states and DC, plus the SIE and Series 6, 7, 63, 65 and 66. Every answer is explained and linked to its official source. Free, no signup.</p>
+<div class="ctas"><a class="btn" href="#states">Find your state</a><a class="btn ghost" href="#exams">See all 8 exams</a></div>
 <div class="stats">
-<div class="stat"><b>891</b><span>state-law questions</span></div>
-<div class="stat"><b>51</b><span>jurisdictions covered</span></div>
-<div class="stat"><b>600+</b><span>general exam questions</span></div>
+<div class="stat"><b>2,138</b><span>state-law questions (1,294 L&amp;H + 844 P&amp;C)</span></div>
+<div class="stat"><b>647</b><span>general exam questions</span></div>
+<div class="stat"><b>8</b><span>live exams, insurance + securities</span></div>
+<div class="stat"><b>51</b><span>jurisdictions: 50 states + DC</span></div>
+<div class="stat"><b>696</b><span>securities flashcards</span></div>
 </div>
 </div>
 </header>
-<section>
+<main>
+<section id="states-section">
 <div class="wrap">
-<h2>Pick your state</h2>
-<p class="sub">Choose your state to start the free Life &amp; Health practice exam. Every question shows the correct answer and a plain-English explanation.</p>
+<h2 id="states">Pick your state</h2>
+<p class="sub">Tap your state for the free Life &amp; Health state exam, or the Property &amp; Casualty link under it. Each question shows the answer, a plain-English explanation and the law it comes from.</p>
+<form class="jump" onsubmit="return false"><label for="pick" style="position:absolute;left:-9999px">Jump to state</label>
+<select id="pick" onchange="if(this.value)location.hash=this.value"><option value="">Jump to your state...</option>
+<option value="alabama">Alabama</option>
+<option value="alaska">Alaska</option>
+<option value="arizona">Arizona</option>
+<option value="arkansas">Arkansas</option>
+<option value="california">California</option>
+<option value="colorado">Colorado</option>
+<option value="connecticut">Connecticut</option>
+<option value="delaware">Delaware</option>
+<option value="district-of-columbia">District of Columbia</option>
+<option value="florida">Florida</option>
+<option value="georgia">Georgia</option>
+<option value="hawaii">Hawaii</option>
+<option value="idaho">Idaho</option>
+<option value="illinois">Illinois</option>
+<option value="indiana">Indiana</option>
+<option value="iowa">Iowa</option>
+<option value="kansas">Kansas</option>
+<option value="kentucky">Kentucky</option>
+<option value="louisiana">Louisiana</option>
+<option value="maine">Maine</option>
+<option value="maryland">Maryland</option>
+<option value="massachusetts">Massachusetts</option>
+<option value="michigan">Michigan</option>
+<option value="minnesota">Minnesota</option>
+<option value="mississippi">Mississippi</option>
+<option value="missouri">Missouri</option>
+<option value="montana">Montana</option>
+<option value="nebraska">Nebraska</option>
+<option value="nevada">Nevada</option>
+<option value="new-hampshire">New Hampshire</option>
+<option value="new-jersey">New Jersey</option>
+<option value="new-mexico">New Mexico</option>
+<option value="new-york">New York</option>
+<option value="north-carolina">North Carolina</option>
+<option value="north-dakota">North Dakota</option>
+<option value="ohio">Ohio</option>
+<option value="oklahoma">Oklahoma</option>
+<option value="oregon">Oregon</option>
+<option value="pennsylvania">Pennsylvania</option>
+<option value="rhode-island">Rhode Island</option>
+<option value="south-carolina">South Carolina</option>
+<option value="south-dakota">South Dakota</option>
+<option value="tennessee">Tennessee</option>
+<option value="texas">Texas</option>
+<option value="utah">Utah</option>
+<option value="vermont">Vermont</option>
+<option value="virginia">Virginia</option>
+<option value="washington">Washington</option>
+<option value="west-virginia">West Virginia</option>
+<option value="wisconsin">Wisconsin</option>
+<option value="wyoming">Wyoming</option>
+</select></form>
 <div class="grid">
-<a class="card" id="alabama" href="https://passthelicense.com/states/alabama-life-and-health-practice-exam"><span class="st">Alabama</span><span class="go">Start free practice &rarr;</span></a>
-<a class="card" id="alaska" href="https://passthelicense.com/states/alaska-life-and-health-practice-exam"><span class="st">Alaska</span><span class="go">Start free practice &rarr;</span></a>
-<a class="card" id="arizona" href="https://passthelicense.com/states/arizona-life-and-health-practice-exam"><span class="st">Arizona</span><span class="go">Start free practice &rarr;</span></a>
-<a class="card" id="arkansas" href="https://passthelicense.com/states/arkansas-life-and-health-practice-exam"><span class="st">Arkansas</span><span class="go">Start free practice &rarr;</span></a>
-<a class="card" id="california" href="https://passthelicense.com/states/california-life-and-health-practice-exam"><span class="st">California</span><span class="go">Start free practice &rarr;</span></a>
-<a class="card" id="colorado" href="https://passthelicense.com/states/colorado-life-and-health-practice-exam"><span class="st">Colorado</span><span class="go">Start free practice &rarr;</span></a>
-<a class="card" id="connecticut" href="https://passthelicense.com/states/connecticut-life-and-health-practice-exam"><span class="st">Connecticut</span><span class="go">Start free practice &rarr;</span></a>
-<a class="card" id="delaware" href="https://passthelicense.com/states/delaware-life-and-health-practice-exam"><span class="st">Delaware</span><span class="go">Start free practice &rarr;</span></a>
-<a class="card" id="district-of-columbia" href="https://passthelicense.com/states/district-of-columbia-life-and-health-practice-exam"><span class="st">District of Columbia</span><span class="go">Start free practice &rarr;</span></a>
-<a class="card" id="florida" href="https://passthelicense.com/states/florida-life-and-health-practice-exam"><span class="st">Florida</span><span class="go">Start free practice &rarr;</span></a>
-<a class="card" id="georgia" href="https://passthelicense.com/states/georgia-life-and-health-practice-exam"><span class="st">Georgia</span><span class="go">Start free practice &rarr;</span></a>
-<a class="card" id="hawaii" href="https://passthelicense.com/states/hawaii-life-and-health-practice-exam"><span class="st">Hawaii</span><span class="go">Start free practice &rarr;</span></a>
-<a class="card" id="idaho" href="https://passthelicense.com/states/idaho-life-and-health-practice-exam"><span class="st">Idaho</span><span class="go">Start free practice &rarr;</span></a>
-<a class="card" id="illinois" href="https://passthelicense.com/states/illinois-life-and-health-practice-exam"><span class="st">Illinois</span><span class="go">Start free practice &rarr;</span></a>
-<a class="card" id="indiana" href="https://passthelicense.com/states/indiana-life-and-health-practice-exam"><span class="st">Indiana</span><span class="go">Start free practice &rarr;</span></a>
-<a class="card" id="iowa" href="https://passthelicense.com/states/iowa-life-and-health-practice-exam"><span class="st">Iowa</span><span class="go">Start free practice &rarr;</span></a>
-<a class="card" id="kansas" href="https://passthelicense.com/states/kansas-life-and-health-practice-exam"><span class="st">Kansas</span><span class="go">Start free practice &rarr;</span></a>
-<a class="card" id="kentucky" href="https://passthelicense.com/states/kentucky-life-and-health-practice-exam"><span class="st">Kentucky</span><span class="go">Start free practice &rarr;</span></a>
-<a class="card" id="louisiana" href="https://passthelicense.com/states/louisiana-life-and-health-practice-exam"><span class="st">Louisiana</span><span class="go">Start free practice &rarr;</span></a>
-<a class="card" id="maine" href="https://passthelicense.com/states/maine-life-and-health-practice-exam"><span class="st">Maine</span><span class="go">Start free practice &rarr;</span></a>
-<a class="card" id="maryland" href="https://passthelicense.com/states/maryland-life-and-health-practice-exam"><span class="st">Maryland</span><span class="go">Start free practice &rarr;</span></a>
-<a class="card" id="massachusetts" href="https://passthelicense.com/states/massachusetts-life-and-health-practice-exam"><span class="st">Massachusetts</span><span class="go">Start free practice &rarr;</span></a>
-<a class="card" id="michigan" href="https://passthelicense.com/states/michigan-life-and-health-practice-exam"><span class="st">Michigan</span><span class="go">Start free practice &rarr;</span></a>
-<a class="card" id="minnesota" href="https://passthelicense.com/states/minnesota-life-and-health-practice-exam"><span class="st">Minnesota</span><span class="go">Start free practice &rarr;</span></a>
-<a class="card" id="mississippi" href="https://passthelicense.com/states/mississippi-life-and-health-practice-exam"><span class="st">Mississippi</span><span class="go">Start free practice &rarr;</span></a>
-<a class="card" id="missouri" href="https://passthelicense.com/states/missouri-life-and-health-practice-exam"><span class="st">Missouri</span><span class="go">Start free practice &rarr;</span></a>
-<a class="card" id="montana" href="https://passthelicense.com/states/montana-life-and-health-practice-exam"><span class="st">Montana</span><span class="go">Start free practice &rarr;</span></a>
-<a class="card" id="nebraska" href="https://passthelicense.com/states/nebraska-life-and-health-practice-exam"><span class="st">Nebraska</span><span class="go">Start free practice &rarr;</span></a>
-<a class="card" id="nevada" href="https://passthelicense.com/states/nevada-life-and-health-practice-exam"><span class="st">Nevada</span><span class="go">Start free practice &rarr;</span></a>
-<a class="card" id="new-hampshire" href="https://passthelicense.com/states/new-hampshire-life-and-health-practice-exam"><span class="st">New Hampshire</span><span class="go">Start free practice &rarr;</span></a>
-<a class="card" id="new-jersey" href="https://passthelicense.com/states/new-jersey-life-and-health-practice-exam"><span class="st">New Jersey</span><span class="go">Start free practice &rarr;</span></a>
-<a class="card" id="new-mexico" href="https://passthelicense.com/states/new-mexico-life-and-health-practice-exam"><span class="st">New Mexico</span><span class="go">Start free practice &rarr;</span></a>
-<a class="card" id="new-york" href="https://passthelicense.com/states/new-york-life-and-health-practice-exam"><span class="st">New York</span><span class="go">Start free practice &rarr;</span></a>
-<a class="card" id="north-carolina" href="https://passthelicense.com/states/north-carolina-life-and-health-practice-exam"><span class="st">North Carolina</span><span class="go">Start free practice &rarr;</span></a>
-<a class="card" id="north-dakota" href="https://passthelicense.com/states/north-dakota-life-and-health-practice-exam"><span class="st">North Dakota</span><span class="go">Start free practice &rarr;</span></a>
-<a class="card" id="ohio" href="https://passthelicense.com/states/ohio-life-and-health-practice-exam"><span class="st">Ohio</span><span class="go">Start free practice &rarr;</span></a>
-<a class="card" id="oklahoma" href="https://passthelicense.com/states/oklahoma-life-and-health-practice-exam"><span class="st">Oklahoma</span><span class="go">Start free practice &rarr;</span></a>
-<a class="card" id="oregon" href="https://passthelicense.com/states/oregon-life-and-health-practice-exam"><span class="st">Oregon</span><span class="go">Start free practice &rarr;</span></a>
-<a class="card" id="pennsylvania" href="https://passthelicense.com/states/pennsylvania-life-and-health-practice-exam"><span class="st">Pennsylvania</span><span class="go">Start free practice &rarr;</span></a>
-<a class="card" id="rhode-island" href="https://passthelicense.com/states/rhode-island-life-and-health-practice-exam"><span class="st">Rhode Island</span><span class="go">Start free practice &rarr;</span></a>
-<a class="card" id="south-carolina" href="https://passthelicense.com/states/south-carolina-life-and-health-practice-exam"><span class="st">South Carolina</span><span class="go">Start free practice &rarr;</span></a>
-<a class="card" id="south-dakota" href="https://passthelicense.com/states/south-dakota-life-and-health-practice-exam"><span class="st">South Dakota</span><span class="go">Start free practice &rarr;</span></a>
-<a class="card" id="tennessee" href="https://passthelicense.com/states/tennessee-life-and-health-practice-exam"><span class="st">Tennessee</span><span class="go">Start free practice &rarr;</span></a>
-<a class="card" id="texas" href="https://passthelicense.com/states/texas-life-and-health-practice-exam"><span class="st">Texas</span><span class="go">Start free practice &rarr;</span></a>
-<a class="card" id="utah" href="https://passthelicense.com/states/utah-life-and-health-practice-exam"><span class="st">Utah</span><span class="go">Start free practice &rarr;</span></a>
-<a class="card" id="vermont" href="https://passthelicense.com/states/vermont-life-and-health-practice-exam"><span class="st">Vermont</span><span class="go">Start free practice &rarr;</span></a>
-<a class="card" id="virginia" href="https://passthelicense.com/states/virginia-life-and-health-practice-exam"><span class="st">Virginia</span><span class="go">Start free practice &rarr;</span></a>
-<a class="card" id="washington" href="https://passthelicense.com/states/washington-life-and-health-practice-exam"><span class="st">Washington</span><span class="go">Start free practice &rarr;</span></a>
-<a class="card" id="west-virginia" href="https://passthelicense.com/states/west-virginia-life-and-health-practice-exam"><span class="st">West Virginia</span><span class="go">Start free practice &rarr;</span></a>
-<a class="card" id="wisconsin" href="https://passthelicense.com/states/wisconsin-life-and-health-practice-exam"><span class="st">Wisconsin</span><span class="go">Start free practice &rarr;</span></a>
-<a class="card" id="wyoming" href="https://passthelicense.com/states/wyoming-life-and-health-practice-exam"><span class="st">Wyoming</span><span class="go">Start free practice &rarr;</span></a>
+<div class="state"><a class="card" id="alabama" href="https://passthelicense.com/states/alabama-life-and-health-practice-exam"><span class="st">Alabama</span><span class="go">Life &amp; Health &rarr;</span></a><a class="pc" href="https://passthelicense.com/states/alabama-property-and-casualty-practice-exam">Property &amp; Casualty&nbsp;&rarr;</a></div>
+<div class="state"><a class="card" id="alaska" href="https://passthelicense.com/states/alaska-life-and-health-practice-exam"><span class="st">Alaska</span><span class="go">Life &amp; Health &rarr;</span></a><a class="pc" href="https://passthelicense.com/states/alaska-property-and-casualty-practice-exam">Property &amp; Casualty&nbsp;&rarr;</a></div>
+<div class="state"><a class="card" id="arizona" href="https://passthelicense.com/states/arizona-life-and-health-practice-exam"><span class="st">Arizona</span><span class="go">Life &amp; Health &rarr;</span></a><a class="pc" href="https://passthelicense.com/states/arizona-property-and-casualty-practice-exam">Property &amp; Casualty&nbsp;&rarr;</a></div>
+<div class="state"><a class="card" id="arkansas" href="https://passthelicense.com/states/arkansas-life-and-health-practice-exam"><span class="st">Arkansas</span><span class="go">Life &amp; Health &rarr;</span></a><a class="pc" href="https://passthelicense.com/states/arkansas-property-and-casualty-practice-exam">Property &amp; Casualty&nbsp;&rarr;</a></div>
+<div class="state"><a class="card" id="california" href="https://passthelicense.com/states/california-life-and-health-practice-exam"><span class="st">California</span><span class="go">Life &amp; Health &rarr;</span></a><a class="pc" href="https://passthelicense.com/states/california-property-and-casualty-practice-exam">Property &amp; Casualty&nbsp;&rarr;</a></div>
+<div class="state"><a class="card" id="colorado" href="https://passthelicense.com/states/colorado-life-and-health-practice-exam"><span class="st">Colorado</span><span class="go">Life &amp; Health &rarr;</span></a><a class="pc" href="https://passthelicense.com/states/colorado-property-and-casualty-practice-exam">Property &amp; Casualty&nbsp;&rarr;</a></div>
+<div class="state"><a class="card" id="connecticut" href="https://passthelicense.com/states/connecticut-life-and-health-practice-exam"><span class="st">Connecticut</span><span class="go">Life &amp; Health &rarr;</span></a><a class="pc" href="https://passthelicense.com/states/connecticut-property-and-casualty-practice-exam">Property &amp; Casualty&nbsp;&rarr;</a></div>
+<div class="state"><a class="card" id="delaware" href="https://passthelicense.com/states/delaware-life-and-health-practice-exam"><span class="st">Delaware</span><span class="go">Life &amp; Health &rarr;</span></a><a class="pc" href="https://passthelicense.com/states/delaware-property-and-casualty-practice-exam">Property &amp; Casualty&nbsp;&rarr;</a></div>
+<div class="state"><a class="card" id="district-of-columbia" href="https://passthelicense.com/states/district-of-columbia-life-and-health-practice-exam"><span class="st">District of Columbia</span><span class="go">Life &amp; Health &rarr;</span></a><a class="pc" href="https://passthelicense.com/states/district-of-columbia-property-and-casualty-practice-exam">Property &amp; Casualty&nbsp;&rarr;</a></div>
+<div class="state"><a class="card" id="florida" href="https://passthelicense.com/states/florida-life-and-health-practice-exam"><span class="st">Florida</span><span class="go">Life &amp; Health &rarr;</span></a><a class="pc" href="https://passthelicense.com/states/florida-property-and-casualty-practice-exam">Property &amp; Casualty&nbsp;&rarr;</a></div>
+<div class="state"><a class="card" id="georgia" href="https://passthelicense.com/states/georgia-life-and-health-practice-exam"><span class="st">Georgia</span><span class="go">Life &amp; Health &rarr;</span></a><a class="pc" href="https://passthelicense.com/states/georgia-property-and-casualty-practice-exam">Property &amp; Casualty&nbsp;&rarr;</a></div>
+<div class="state"><a class="card" id="hawaii" href="https://passthelicense.com/states/hawaii-life-and-health-practice-exam"><span class="st">Hawaii</span><span class="go">Life &amp; Health &rarr;</span></a><a class="pc" href="https://passthelicense.com/states/hawaii-property-and-casualty-practice-exam">Property &amp; Casualty&nbsp;&rarr;</a></div>
+<div class="state"><a class="card" id="idaho" href="https://passthelicense.com/states/idaho-life-and-health-practice-exam"><span class="st">Idaho</span><span class="go">Life &amp; Health &rarr;</span></a><a class="pc" href="https://passthelicense.com/states/idaho-property-and-casualty-practice-exam">Property &amp; Casualty&nbsp;&rarr;</a></div>
+<div class="state"><a class="card" id="illinois" href="https://passthelicense.com/states/illinois-life-and-health-practice-exam"><span class="st">Illinois</span><span class="go">Life &amp; Health &rarr;</span></a><a class="pc" href="https://passthelicense.com/states/illinois-property-and-casualty-practice-exam">Property &amp; Casualty&nbsp;&rarr;</a></div>
+<div class="state"><a class="card" id="indiana" href="https://passthelicense.com/states/indiana-life-and-health-practice-exam"><span class="st">Indiana</span><span class="go">Life &amp; Health &rarr;</span></a><a class="pc" href="https://passthelicense.com/states/indiana-property-and-casualty-practice-exam">Property &amp; Casualty&nbsp;&rarr;</a></div>
+<div class="state"><a class="card" id="iowa" href="https://passthelicense.com/states/iowa-life-and-health-practice-exam"><span class="st">Iowa</span><span class="go">Life &amp; Health &rarr;</span></a><a class="pc" href="https://passthelicense.com/states/iowa-property-and-casualty-practice-exam">Property &amp; Casualty&nbsp;&rarr;</a></div>
+<div class="state"><a class="card" id="kansas" href="https://passthelicense.com/states/kansas-life-and-health-practice-exam"><span class="st">Kansas</span><span class="go">Life &amp; Health &rarr;</span></a><a class="pc" href="https://passthelicense.com/states/kansas-property-and-casualty-practice-exam">Property &amp; Casualty&nbsp;&rarr;</a></div>
+<div class="state"><a class="card" id="kentucky" href="https://passthelicense.com/states/kentucky-life-and-health-practice-exam"><span class="st">Kentucky</span><span class="go">Life &amp; Health &rarr;</span></a><a class="pc" href="https://passthelicense.com/states/kentucky-property-and-casualty-practice-exam">Property &amp; Casualty&nbsp;&rarr;</a></div>
+<div class="state"><a class="card" id="louisiana" href="https://passthelicense.com/states/louisiana-life-and-health-practice-exam"><span class="st">Louisiana</span><span class="go">Life &amp; Health &rarr;</span></a><a class="pc" href="https://passthelicense.com/states/louisiana-property-and-casualty-practice-exam">Property &amp; Casualty&nbsp;&rarr;</a></div>
+<div class="state"><a class="card" id="maine" href="https://passthelicense.com/states/maine-life-and-health-practice-exam"><span class="st">Maine</span><span class="go">Life &amp; Health &rarr;</span></a><a class="pc" href="https://passthelicense.com/states/maine-property-and-casualty-practice-exam">Property &amp; Casualty&nbsp;&rarr;</a></div>
+<div class="state"><a class="card" id="maryland" href="https://passthelicense.com/states/maryland-life-and-health-practice-exam"><span class="st">Maryland</span><span class="go">Life &amp; Health &rarr;</span></a><a class="pc" href="https://passthelicense.com/states/maryland-property-and-casualty-practice-exam">Property &amp; Casualty&nbsp;&rarr;</a></div>
+<div class="state"><a class="card" id="massachusetts" href="https://passthelicense.com/states/massachusetts-life-and-health-practice-exam"><span class="st">Massachusetts</span><span class="go">Life &amp; Health &rarr;</span></a><a class="pc" href="https://passthelicense.com/states/massachusetts-property-and-casualty-practice-exam">Property &amp; Casualty&nbsp;&rarr;</a></div>
+<div class="state"><a class="card" id="michigan" href="https://passthelicense.com/states/michigan-life-and-health-practice-exam"><span class="st">Michigan</span><span class="go">Life &amp; Health &rarr;</span></a><a class="pc" href="https://passthelicense.com/states/michigan-property-and-casualty-practice-exam">Property &amp; Casualty&nbsp;&rarr;</a></div>
+<div class="state"><a class="card" id="minnesota" href="https://passthelicense.com/states/minnesota-life-and-health-practice-exam"><span class="st">Minnesota</span><span class="go">Life &amp; Health &rarr;</span></a><a class="pc" href="https://passthelicense.com/states/minnesota-property-and-casualty-practice-exam">Property &amp; Casualty&nbsp;&rarr;</a></div>
+<div class="state"><a class="card" id="mississippi" href="https://passthelicense.com/states/mississippi-life-and-health-practice-exam"><span class="st">Mississippi</span><span class="go">Life &amp; Health &rarr;</span></a><a class="pc" href="https://passthelicense.com/states/mississippi-property-and-casualty-practice-exam">Property &amp; Casualty&nbsp;&rarr;</a></div>
+<div class="state"><a class="card" id="missouri" href="https://passthelicense.com/states/missouri-life-and-health-practice-exam"><span class="st">Missouri</span><span class="go">Life &amp; Health &rarr;</span></a><a class="pc" href="https://passthelicense.com/states/missouri-property-and-casualty-practice-exam">Property &amp; Casualty&nbsp;&rarr;</a></div>
+<div class="state"><a class="card" id="montana" href="https://passthelicense.com/states/montana-life-and-health-practice-exam"><span class="st">Montana</span><span class="go">Life &amp; Health &rarr;</span></a><a class="pc" href="https://passthelicense.com/states/montana-property-and-casualty-practice-exam">Property &amp; Casualty&nbsp;&rarr;</a></div>
+<div class="state"><a class="card" id="nebraska" href="https://passthelicense.com/states/nebraska-life-and-health-practice-exam"><span class="st">Nebraska</span><span class="go">Life &amp; Health &rarr;</span></a><a class="pc" href="https://passthelicense.com/states/nebraska-property-and-casualty-practice-exam">Property &amp; Casualty&nbsp;&rarr;</a></div>
+<div class="state"><a class="card" id="nevada" href="https://passthelicense.com/states/nevada-life-and-health-practice-exam"><span class="st">Nevada</span><span class="go">Life &amp; Health &rarr;</span></a><a class="pc" href="https://passthelicense.com/states/nevada-property-and-casualty-practice-exam">Property &amp; Casualty&nbsp;&rarr;</a></div>
+<div class="state"><a class="card" id="new-hampshire" href="https://passthelicense.com/states/new-hampshire-life-and-health-practice-exam"><span class="st">New Hampshire</span><span class="go">Life &amp; Health &rarr;</span></a><a class="pc" href="https://passthelicense.com/states/new-hampshire-property-and-casualty-practice-exam">Property &amp; Casualty&nbsp;&rarr;</a></div>
+<div class="state"><a class="card" id="new-jersey" href="https://passthelicense.com/states/new-jersey-life-and-health-practice-exam"><span class="st">New Jersey</span><span class="go">Life &amp; Health &rarr;</span></a><a class="pc" href="https://passthelicense.com/states/new-jersey-property-and-casualty-practice-exam">Property &amp; Casualty&nbsp;&rarr;</a></div>
+<div class="state"><a class="card" id="new-mexico" href="https://passthelicense.com/states/new-mexico-life-and-health-practice-exam"><span class="st">New Mexico</span><span class="go">Life &amp; Health &rarr;</span></a><a class="pc" href="https://passthelicense.com/states/new-mexico-property-and-casualty-practice-exam">Property &amp; Casualty&nbsp;&rarr;</a></div>
+<div class="state"><a class="card" id="new-york" href="https://passthelicense.com/states/new-york-life-and-health-practice-exam"><span class="st">New York</span><span class="go">Life &amp; Health &rarr;</span></a><a class="pc" href="https://passthelicense.com/states/new-york-property-and-casualty-practice-exam">Property &amp; Casualty&nbsp;&rarr;</a></div>
+<div class="state"><a class="card" id="north-carolina" href="https://passthelicense.com/states/north-carolina-life-and-health-practice-exam"><span class="st">North Carolina</span><span class="go">Life &amp; Health &rarr;</span></a><a class="pc" href="https://passthelicense.com/states/north-carolina-property-and-casualty-practice-exam">Property &amp; Casualty&nbsp;&rarr;</a></div>
+<div class="state"><a class="card" id="north-dakota" href="https://passthelicense.com/states/north-dakota-life-and-health-practice-exam"><span class="st">North Dakota</span><span class="go">Life &amp; Health &rarr;</span></a><a class="pc" href="https://passthelicense.com/states/north-dakota-property-and-casualty-practice-exam">Property &amp; Casualty&nbsp;&rarr;</a></div>
+<div class="state"><a class="card" id="ohio" href="https://passthelicense.com/states/ohio-life-and-health-practice-exam"><span class="st">Ohio</span><span class="go">Life &amp; Health &rarr;</span></a><a class="pc" href="https://passthelicense.com/states/ohio-property-and-casualty-practice-exam">Property &amp; Casualty&nbsp;&rarr;</a></div>
+<div class="state"><a class="card" id="oklahoma" href="https://passthelicense.com/states/oklahoma-life-and-health-practice-exam"><span class="st">Oklahoma</span><span class="go">Life &amp; Health &rarr;</span></a><a class="pc" href="https://passthelicense.com/states/oklahoma-property-and-casualty-practice-exam">Property &amp; Casualty&nbsp;&rarr;</a></div>
+<div class="state"><a class="card" id="oregon" href="https://passthelicense.com/states/oregon-life-and-health-practice-exam"><span class="st">Oregon</span><span class="go">Life &amp; Health &rarr;</span></a><a class="pc" href="https://passthelicense.com/states/oregon-property-and-casualty-practice-exam">Property &amp; Casualty&nbsp;&rarr;</a></div>
+<div class="state"><a class="card" id="pennsylvania" href="https://passthelicense.com/states/pennsylvania-life-and-health-practice-exam"><span class="st">Pennsylvania</span><span class="go">Life &amp; Health &rarr;</span></a><a class="pc" href="https://passthelicense.com/states/pennsylvania-property-and-casualty-practice-exam">Property &amp; Casualty&nbsp;&rarr;</a></div>
+<div class="state"><a class="card" id="rhode-island" href="https://passthelicense.com/states/rhode-island-life-and-health-practice-exam"><span class="st">Rhode Island</span><span class="go">Life &amp; Health &rarr;</span></a><a class="pc" href="https://passthelicense.com/states/rhode-island-property-and-casualty-practice-exam">Property &amp; Casualty&nbsp;&rarr;</a></div>
+<div class="state"><a class="card" id="south-carolina" href="https://passthelicense.com/states/south-carolina-life-and-health-practice-exam"><span class="st">South Carolina</span><span class="go">Life &amp; Health &rarr;</span></a><a class="pc" href="https://passthelicense.com/states/south-carolina-property-and-casualty-practice-exam">Property &amp; Casualty&nbsp;&rarr;</a></div>
+<div class="state"><a class="card" id="south-dakota" href="https://passthelicense.com/states/south-dakota-life-and-health-practice-exam"><span class="st">South Dakota</span><span class="go">Life &amp; Health &rarr;</span></a><a class="pc" href="https://passthelicense.com/states/south-dakota-property-and-casualty-practice-exam">Property &amp; Casualty&nbsp;&rarr;</a></div>
+<div class="state"><a class="card" id="tennessee" href="https://passthelicense.com/states/tennessee-life-and-health-practice-exam"><span class="st">Tennessee</span><span class="go">Life &amp; Health &rarr;</span></a><a class="pc" href="https://passthelicense.com/states/tennessee-property-and-casualty-practice-exam">Property &amp; Casualty&nbsp;&rarr;</a></div>
+<div class="state"><a class="card" id="texas" href="https://passthelicense.com/states/texas-life-and-health-practice-exam"><span class="st">Texas</span><span class="go">Life &amp; Health &rarr;</span></a><a class="pc" href="https://passthelicense.com/states/texas-property-and-casualty-practice-exam">Property &amp; Casualty&nbsp;&rarr;</a></div>
+<div class="state"><a class="card" id="utah" href="https://passthelicense.com/states/utah-life-and-health-practice-exam"><span class="st">Utah</span><span class="go">Life &amp; Health &rarr;</span></a><a class="pc" href="https://passthelicense.com/states/utah-property-and-casualty-practice-exam">Property &amp; Casualty&nbsp;&rarr;</a></div>
+<div class="state"><a class="card" id="vermont" href="https://passthelicense.com/states/vermont-life-and-health-practice-exam"><span class="st">Vermont</span><span class="go">Life &amp; Health &rarr;</span></a><a class="pc" href="https://passthelicense.com/states/vermont-property-and-casualty-practice-exam">Property &amp; Casualty&nbsp;&rarr;</a></div>
+<div class="state"><a class="card" id="virginia" href="https://passthelicense.com/states/virginia-life-and-health-practice-exam"><span class="st">Virginia</span><span class="go">Life &amp; Health &rarr;</span></a><a class="pc" href="https://passthelicense.com/states/virginia-property-and-casualty-practice-exam">Property &amp; Casualty&nbsp;&rarr;</a></div>
+<div class="state"><a class="card" id="washington" href="https://passthelicense.com/states/washington-life-and-health-practice-exam"><span class="st">Washington</span><span class="go">Life &amp; Health &rarr;</span></a><a class="pc" href="https://passthelicense.com/states/washington-property-and-casualty-practice-exam">Property &amp; Casualty&nbsp;&rarr;</a></div>
+<div class="state"><a class="card" id="west-virginia" href="https://passthelicense.com/states/west-virginia-life-and-health-practice-exam"><span class="st">West Virginia</span><span class="go">Life &amp; Health &rarr;</span></a><a class="pc" href="https://passthelicense.com/states/west-virginia-property-and-casualty-practice-exam">Property &amp; Casualty&nbsp;&rarr;</a></div>
+<div class="state"><a class="card" id="wisconsin" href="https://passthelicense.com/states/wisconsin-life-and-health-practice-exam"><span class="st">Wisconsin</span><span class="go">Life &amp; Health &rarr;</span></a><a class="pc" href="https://passthelicense.com/states/wisconsin-property-and-casualty-practice-exam">Property &amp; Casualty&nbsp;&rarr;</a></div>
+<div class="state"><a class="card" id="wyoming" href="https://passthelicense.com/states/wyoming-life-and-health-practice-exam"><span class="st">Wyoming</span><span class="go">Life &amp; Health &rarr;</span></a><a class="pc" href="https://passthelicense.com/states/wyoming-property-and-casualty-practice-exam">Property &amp; Casualty&nbsp;&rarr;</a></div>
 </div>
 </div>
 </section>
 <section>
 <div class="wrap">
-<div class="faq">
-<h2>About these practice exams</h2>
-<h3>Are they really free?</h3>
-<p>Yes. Every state exam on this page is free with no account and no signup. The exams are published by Pass the License, a free study resource from Blackwater Digital Solutions.</p>
-<h3>Where do the questions come from?</h3>
-<p>Each question is written from official state sources - state statutes, department of insurance regulations, and producer licensing guides - and reviewed against those sources.</p>
-<h3>Which exams are covered?</h3>
-<p>Life &amp; Health practice exams are live for all 50 states plus DC. Property &amp; Casualty exams are rolling out state by state.</p>
-<h3>How should I use them?</h3>
-<p>Take the exam for your state, read every explanation (including the ones you got right), and retake until you consistently score above your state's passing requirement.</p>
+<h2 id="exams">All 8 live exams</h2>
+<p class="sub">Short practice sets to learn, timed full exams to test yourself, and a topic breakdown after every exam.</p>
+<div class="exams">
+<a class="exam" href="https://passthelicense.com/life-health-practice-test"><span class="tag">Insurance</span><b>Life &amp; Health</b><span class="cnt">1,294 state questions + general bank</span><span class="blurb">Life, health, annuities and policy provisions, plus state law for all 50 states and DC.</span><span class="go">Start practice &rarr;</span></a>
+<a class="exam" href="https://passthelicense.com/property-casualty-practice-test"><span class="tag">Insurance</span><b>Property &amp; Casualty</b><span class="cnt">844 state questions + general bank</span><span class="blurb">Homeowners, auto, commercial lines and liability, plus state law for all 50 states and DC.</span><span class="go">Start practice &rarr;</span></a>
+<a class="exam" href="https://passthelicense.com/sie-practice-test"><span class="tag">FINRA</span><b>SIE</b><span class="cnt">348 questions</span><span class="blurb">Securities Industry Essentials - the entry exam that pairs with the Series 6 and 7.</span><span class="go">Start practice &rarr;</span></a>
+<a class="exam" href="https://passthelicense.com/series-6-practice-test"><span class="tag">FINRA</span><b>Series 6</b><span class="cnt">254 questions</span><span class="blurb">Investment company and variable contracts representative.</span><span class="go">Start practice &rarr;</span></a>
+<a class="exam" href="https://passthelicense.com/series-7-practice-test"><span class="tag">FINRA</span><b>Series 7</b><span class="cnt">610 questions</span><span class="blurb">General securities representative, with a timed 125-question full exam.</span><span class="go">Start practice &rarr;</span></a>
+<a class="exam" href="https://passthelicense.com/series-63-practice-test"><span class="tag">NASAA</span><b>Series 63</b><span class="cnt">NASAA bank: 589 questions</span><span class="blurb">Uniform Securities Agent State Law exam.</span><span class="go">Start practice &rarr;</span></a>
+<a class="exam" href="https://passthelicense.com/series-65-practice-test"><span class="tag">NASAA</span><b>Series 65</b><span class="cnt">NASAA bank: 589 questions</span><span class="blurb">Uniform Investment Adviser Law exam.</span><span class="go">Start practice &rarr;</span></a>
+<a class="exam" href="https://passthelicense.com/series-66-practice-test"><span class="tag">NASAA</span><b>Series 66</b><span class="cnt">NASAA bank: 589 questions</span><span class="blurb">Uniform Combined State Law exam (taken with the Series 7).</span><span class="go">Start practice &rarr;</span></a>
 </div>
-<div class="cta">
-<a class="btn" href="https://passthelicense.com/">Browse all exams at PassTheLicense.com</a>
+<div class="band">
+<div><h3>696 securities flashcards</h3><p>Quick review decks for the SIE, Series 6, 7, 63, 65 and 66 - mark the ones you miss and drill them later. Insurance decks too.</p></div>
+<a class="btn" href="https://passthelicense.com/flashcards/">Open flashcards</a>
 </div>
 </div>
 </section>
+<section>
+<div class="wrap">
+<h2>Why study here</h2>
+<div class="feats" style="margin-top:14px">
+<div class="feat"><b>Sourced explanations</b><p>Every answer cites the statute, regulation or rule behind it, so you learn the why.</p></div>
+<div class="feat"><b>Real exam pacing</b><p>Exam mode is timed and weighted like the official outline, with results by topic.</p></div>
+<div class="feat"><b>Your progress, your device</b><p>Nothing to sign up for. Move progress between phone and computer with one small file.</p></div>
+<div class="feat"><b>Free, no signup</b><p>No account, no paywall, no email required. Open a state or exam and start.</p></div>
+</div>
+</div>
+</section>
+<section>
+<div class="wrap">
+<h2 id="faq">Questions</h2>
+<div style="margin-top:14px">
+<details><summary>Is it really free?</summary><p>Yes. Every exam, state page and flashcard deck is free with no account and no signup. Pass the License is a free study resource from Blackwater Digital Solutions.</p></details>
+<details><summary>What does each state page cover?</summary><p>Every state card links to two state-law exams: Life &amp; Health (the main card) and Property &amp; Casualty (the link under it). Both are live for all 50 states plus DC. Each state set is a focused group of state-specific questions, and each one links to the statute or regulation it comes from. The general (national) content for each line is on its main exam page. The securities exams (SIE, Series 6, 7, 63, 65, 66) are national, so they have no state step.</p></details>
+<details><summary>Where do the questions come from?</summary><p>Questions are written from official sources - state statutes, department of insurance regulations, producer licensing guides, FINRA and NASAA exam outlines and rules - and every explanation links back to its source.</p></details>
+<details><summary>How does scoring work?</summary><p>Short practice sets are for learning, with an explanation for every question. Exam mode is a timed, full-length test weighted like the official outline, with results broken down by topic. Scores are a raw percent correct. Official passing scores are set by each exam sponsor (and by the state for insurance), and FINRA reports a scaled score, so check the passing score listed on each exam page. Our own target before test day: 80% or better on several full-length Exam mode tests. That is a study benchmark, not a guarantee.</p></details>
+<details><summary>What should I study first?</summary><p>Insurance: take the general Life &amp; Health or Property &amp; Casualty exam first, then add your state's law questions once the core concepts stick. Securities: start with the SIE - it is a corequisite for the Series 6 and 7 - then move to your top-off exam, and the 63, 65 or 66 your firm requires. In every case, start with short sets, then switch to full timed exams, and use the topic breakdown to pick what to review next.</p></details>
+<details><summary>What if I fail and need to retake?</summary><p>FINRA exams (SIE, Series 6, Series 7) currently require a 30-day wait after a first or second failed attempt and 180 days after a third failure within two years. Starting January 19, 2027 those drop to 15 days and 60 days. A wait applies only to the exam you failed. NASAA exams (63, 65, 66) and state insurance exams set their own retake rules - check your candidate handbook. Use the wait: retake our full exams, focus on your weakest topics, and read every explanation, including the ones you got right.</p></details>
+<details><summary>Can I keep my progress on another device?</summary><p>Yes. Scores, missed questions and marked flashcards stay in your browser - nothing is sent to us. Use <a href="https://passthelicense.com/progress">Move my progress</a> to download a small file and load it on your phone or another computer.</p></details>
+</div>
+<div class="final"><a class="btn" href="https://passthelicense.com/exams">Browse everything at PassTheLicense.com</a></div>
+</div>
+</section>
+</main>
 <footer>
 <div class="wrap">
 <p>A free study resource by <a href="https://passthelicense.com/">Pass the License</a> &middot; Blackwater Digital Solutions</p>
+<p>Not affiliated with FINRA, NASAA, or any state department of insurance. Passing scores and rules are set by each exam sponsor.</p>
 </div>
 </footer>
 </body>
